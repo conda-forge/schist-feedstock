@@ -24,7 +24,7 @@ requirements:
     - python >={{ python_min }}
     - "graph-tool-base >=3.0"
     - pycairo
-    - "scanpy < 1.13"
+    - "scanpy <1.13"
     - numpy
     - scipy
     - pandas
